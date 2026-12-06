@@ -1,8 +1,8 @@
 # Michael Pyle
 
-**IT infrastructure and cybersecurity student | Kilgore, TX**
+**Network & systems administration | Kilgore, TX**
 
-AAS in Network Administration & Cybersecurity at Kilgore College (expected December 2026). I pair CompTIA certifications with hands-on infrastructure work, from a self-built enterprise homelab to a fully deployed client network.
+AAS in Network Administration & Cybersecurity, Kilgore College (graduating December 11, 2026). I pair CompTIA certifications with hands-on infrastructure work, from a self-built enterprise homelab to a fully deployed client network. I've been building and fixing computers since the '90s, including nine years at Best Buy and eleven running IT for a local automotive business.
 
 [Résumé](resume.md) | [LinkedIn](https://www.linkedin.com/in/michaelpyletx) | [Email](https://mail.google.com/mail/?view=cm&fs=1&to=michael.pyle@gmail.com)
 
