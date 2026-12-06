@@ -25,21 +25,27 @@ Designed and deployed a Proxmox-based network for a small business: five VLANs o
 
 **Tools:** Proxmox VE, MikroTik RouterOS, VLANs
 
+## Recognition
+- 2026 NSF Advanced Technological Education Student Award for Excellence
+- Poster presenter, 2026 National ATE PI Conference (Washington, D.C.)
+- 9th nationally, SANS AWS Skills to Jobs CTF
+
 ---
 
 ## Certifications
-
 | Certification | Status |
 |---|---|
-| CompTIA Tech+ | Earned |
 | CompTIA Network+ | Earned |
+| CompTIA Tech+ | Earned |
+| AWS Academy Cloud Foundations | Earned, Oct 2026 |
 | Help Desk Technician Certificate, Kilgore College | Earned, May 2026 |
 | CompTIA Linux+ | Voucher secured, studying |
 | CompTIA Security+ | In progress |
-
 ---
 
 ## Experience
-
-**IT Lab Technician / Assistant, Kilgore College** (October 2025 to present)
-Hands-on technical support for students using campus applications and coursework software, primarily Microsoft Office.
+- **IT Infrastructure Consultant (Freelance), Kilgore Automotive** — Nov 2025 to present
+- **Freelance IT Field Technician** (WorkMarket, Field Nation) — Oct 2026 to present
+- **Information Technology Technician, Kilgore College** — Oct 2025 to Dec 2026
+- **Service Writer & IT Administrator, Kilgore Automotive** — 2007 to 2018
+- **Computer Technician to Service Manager, Best Buy** — 1995 to 2003
